@@ -1,0 +1,109 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Custom Video View -->
+    <com.example.fypskinbuddy.CustomVideoView
+        android:id="@+id/videoView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+<TextView
+    android:id="@+id/nature"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Let Nature"
+    android:fontFamily="@font/protest"
+    android:textSize="50sp"
+    android:layout_alignParentLeft="true"
+    android:layout_alignParentTop="true"
+    android:layout_marginTop="60dp"
+    android:layout_marginLeft="20dp"
+    android:textColor="@color/white"
+    ></TextView>
+    <TextView
+        android:id="@+id/heal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Heal Your Skin"
+        android:fontFamily="@font/protest"
+       android:textColor="@color/white"
+        android:layout_marginTop="8dp"
+        android:textSize="30sp"
+        android:layout_marginLeft="20dp"
+        android:layout_below="@+id/nature" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Get personalized skincare advice,\n natural remedies and more!"
+        android:textColor="@color/white"
+        android:fontFamily="serif"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:layout_centerHorizontal="true"
+        android:layout_above="@+id/navigation_bar"
+     android:layout_marginBottom="30dp"
+        ></TextView>
+    <LinearLayout
+        android:id="@+id/navigation_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginBottom="70dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:backgroundTint="#54402B"
+        android:background="@drawable/rounded_transparent_bar"
+
+        android:paddingEnd="20dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:stateListAnimator="@null"
+        android:onClick="onGetStartedClicked"> <!-- Set click handler on the whole bar -->
+
+        <!-- Play Icon - The white circle with a dark triangle/arrow -->
+        <ImageButton
+            android:id="@+id/btnPlayIcon"
+            android:layout_width="53dp"
+            android:layout_height="53dp"
+            android:background="@drawable/circle_white_bg"
+            android:src="@drawable/side_pic"
+            android:contentDescription="Start Icon"
+           android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:layout_marginVertical="16dp"
+            android:layout_marginEnd="16dp" />
+
+        <!-- "Get Started >>>" Text Label -->
+        <TextView
+            android:id="@+id/tvStartText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Get Started >>"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:fontFamily="serif"
+            android:layout_marginLeft="20dp"
+            android:gravity="start|center_vertical" />
+
+    </LinearLayout>
+
+
+    <!--       -->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        -->
+<!--       -->
+<!--        android:fontFamily="serif"-->
+<!--        android:textAllCaps="false"-->
+<!--        android:layout_centerInParent="true"-->
+<!--       -->
+<!--        android:padding="12dp"-->
+<!--        android:textSize="18sp"-->
+<!--        style="@style/SkinProblemButton"-->
+<!--        android:layout_marginHorizontal="30dp"-->
+<!--        android:background="@android:color/white"-->
+<!--      android:textColor="@color/white" />-->
+
+</RelativeLayout>

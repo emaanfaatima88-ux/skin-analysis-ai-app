@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="874dp"
+    android:background="@drawable/button_round_beige">
+  <ImageView
+      android:layout_width="219.52dp"
+      android:layout_height="225.03dp"
+      android:layout_marginLeft="-90dp"
+      android:layout_marginRight="284.48dp"
+      android:layout_marginTop="580dp"
+      android:layout_marginBottom="-17.03dp"
+      android:scaleType="centerInside"
+      android:src="@drawable/drawable_image" />
+  <ImageView
+      android:layout_width="190dp"
+      android:layout_height="192.17dp"
+      android:layout_marginLeft="250dp"
+      android:layout_marginRight="-87.86dp"
+      android:layout_marginTop="615dp"
+      android:layout_marginBottom="-14.17dp"
+      android:scaleType="centerInside"
+      android:src="@drawable/drawable_image_1" />
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="65dp"
+      android:layout_marginTop="85dp"
+      android:layout_gravity="center"
+      android:gravity="left|center_vertical"
+      android:includeFontPadding="false"
+      android:fontFamily="cursive"
+      android:textStyle="bold"
+      android:maxLines="1"
+      android:singleLine="true"
+
+      android:text="SkinBuddy"
+
+      android:textColor="#FF2F4B3C"
+
+      android:textSize="48dp" />
+
+
+
+  <FrameLayout
+
+      android:id="@+id/btnGetStarted"
+
+      android:layout_width="166dp"
+
+      android:layout_height="48dp"
+
+      android:layout_marginRight="117dp"
+
+      android:layout_marginBottom="187dp"
+
+      android:layout_gravity="bottom|right"
+
+      android:background="@drawable/drawable_shape_1"
+
+      android:clickable="true"
+
+      android:focusable="true">
+
+
+    <ImageView
+
+        android:layout_width="match_parent"
+
+        android:layout_height="match_parent"
+
+        android:background="@drawable/drawable_shape_2"
+
+        android:scaleType="centerCrop" />
+
+
+
+    <TextView
+
+
+
+        android:layout_width="match_parent"
+
+        android:layout_height="24dp"
+
+        android:layout_marginLeft="7dp"
+
+        android:layout_gravity="center"
+
+        android:gravity="left|center_vertical"
+
+        android:includeFontPadding="false"
+
+        android:maxLines="1"
+
+        android:paddingHorizontal="18dp"
+
+        android:singleLine="true"
+
+        android:text="Lets Get Started"
+
+        android:textColor="#FFFFFFFF"
+
+        android:textSize="16dp" />
+
+  </FrameLayout>
+
+
+  <TextView
+
+      android:layout_width="281dp"
+
+      android:layout_height="72dp"
+
+      android:layout_marginLeft="0.5dp"
+
+      android:layout_marginTop="555dp"
+
+      android:layout_gravity="center_horizontal"
+
+      android:gravity="center"
+
+      android:includeFontPadding="false"
+
+      android:fontFamily="serif"
+
+      android:lineHeight="24dp"
+
+      android:maxLines="3"
+
+      android:text="Your beauty starts here... with our distinctive remedies that give you confidence."
+
+      android:textColor="#FF1E1E1E"
+
+      android:textSize="16dp" />
+
+
+
+  <ImageView
+
+      android:layout_width="610.5dp"
+
+      android:layout_height="639dp"
+
+      android:layout_marginLeft="-93dp"
+
+      android:layout_marginTop="-128dp"
+
+      android:layout_gravity="top|left"
+
+      android:scaleType="centerInside"
+
+      android:src="@drawable/drawable_image_2" />
+
+
+
+
+
+</FrameLayout>

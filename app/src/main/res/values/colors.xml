@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="dark_green">#2F4B3C</color>
+    <color name="light_bg">#F4F4F4</color>
+    <color name="card_background_color">#FFFFFF</color>
+    <color name="light_beige">#E8E1D4</color>
+    <color name="accent_green_button">#4ADE80</color>
+    <color name="dark_green_text">#1E2228</color>
+    <color name="AIdarkGreen">#2E7D32</color>
+    <color name="AIlightGreen">#F1F8E9</color>
+    <color name="red">#D32F2F</color>
+</resources>

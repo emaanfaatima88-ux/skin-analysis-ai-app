@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_favourites"
+            android:icon="@drawable/favourite"
+            android:title="Favourites" />
+        <item
+            android:id="@+id/nav_chatbot"
+            android:icon="@drawable/ic_chatbot"
+            android:title="Chatbot" />
+        <item
+            android:id="@+id/nav_support"
+            android:icon="@drawable/help"
+            android:title="Help And Support" />
+    </group>
+
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/logout"
+                android:title="Logout" />
+        </menu>
+    </item>
+
+</menu>

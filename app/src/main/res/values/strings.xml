@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SkinBuddy</string>
+    <string name="app_logo_name">SkinBot</string>
+
+    <string name="intro_title">Your Personal Skin Remedy Chatbot</string>
+    <string name="intro_description">Let Nature, Heal Your Skin. Get personalized skincare advice, natural remedy suggestions, and more!</string>
+    <string name="button_get_started">Get Started >>> </string>
+    <string name="icon_description">Chatbot icon with a leaf symbol</string>
+    <string name="skin_type_format">Skin Type: %s</string>
+    <string name="default_web_client_id">1081397637464-g9qu1e7q72vlef2km93giqsdebkvqqbq.apps.googleusercontent.com</string>
+
+
+    <string name="signup_title">Let Your Skin Heal Naturally</string>
+    <string name="signup_subtitle">Improve your skin health today</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="button_create_account">Create account</string>
+    <string name="text_or">Or</string>
+    <string name="text_already_have_account">Already have an account? Log in</string>
+    <string name="login_subtitle">Heal your skin from within</string>
+    <string name="text_forgot_password">Forgot Password?</string>
+    <string name="button_login">Log In</string>
+    <string name="text_no_account_yet">Do not have an account? Sign up</string>
+</resources>
