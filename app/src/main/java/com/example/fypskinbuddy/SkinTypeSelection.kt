@@ -44,7 +44,7 @@ class SkinTypeSelection : AppCompatActivity() {
     private lateinit var layoutLoading: LinearLayout
 
     // ───── GROQ API SETTINGS ─────
-    private val GROQ_API_KEY = "YOUR_API_KEY_HERE"
+    private val GROQ_API_KEY = "YOUR_GROK_API_KEY_HERE"
     private val GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
     private val TAG = "SkinBuddy"
 
